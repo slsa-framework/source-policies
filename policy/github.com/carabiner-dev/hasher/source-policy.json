@@ -1,0 +1,14 @@
+{
+  "canonical_repo": "https://github.com/carabiner-dev/hasher",
+  "protected_branches": [
+    {
+      "since": "2026-11-28T21:03:45.813Z",
+      "name": "main",
+      "target_slsa_source_level": "SLSA_SOURCE_LEVEL_3"
+    }
+  ],
+  "protected_tag": {
+    "since": "2026-11-28T21:03:45.813Z",
+    "tag_hygiene": true
+  }
+}

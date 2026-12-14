@@ -1,0 +1,14 @@
+{
+  "canonical_repo": "https://github.com/jbfavre/mikrotik-fleet-autopilot",
+  "protected_branches": [
+    {
+      "since": "0001-01-01T00:00:00.000Z",
+      "name": "main",
+      "target_slsa_source_level": "SLSA_SOURCE_LEVEL_1"
+    }
+  ],
+  "protected_tag": {
+    "since": "2026-12-11T17:29:34.465Z",
+    "tag_hygiene": true
+  }
+}

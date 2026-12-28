@@ -2,9 +2,9 @@
   "canonical_repo": "https://github.com/carabiner-dev/jsonl",
   "protected_branches": [
     {
-      "since": "0001-01-01T00:00:00.000Z",
+      "since": "2026-12-28T08:31:09.693Z",
       "name": "main",
-      "target_slsa_source_level": "SLSA_SOURCE_LEVEL_1"
+      "target_slsa_source_level": "SLSA_SOURCE_LEVEL_3"
     }
   ],
   "protected_tag": {

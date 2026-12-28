@@ -1,0 +1,14 @@
+{
+  "canonical_repo": "https://github.com/carabiner-dev/github",
+  "protected_branches": [
+    {
+      "since": "2026-12-28T08:49:54.142Z",
+      "name": "main",
+      "target_slsa_source_level": "SLSA_SOURCE_LEVEL_3"
+    }
+  ],
+  "protected_tag": {
+    "since": "2026-12-28T08:49:53.411Z",
+    "tag_hygiene": true
+  }
+}
